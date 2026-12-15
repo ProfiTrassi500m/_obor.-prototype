@@ -1,0 +1,154 @@
+- type: entity
+  parent: [ClothingHeadHardsuitInsulatedBase, ClothingHeadHardsuitBase, BaseSunriseHardsuitHelmetNVD, SunriseHardsuitHelmetNightVisionSyndie, BaseMajorContraband]
+  id: _obor.3-hardhelmet
+  name: Штурмовой шлем скафандра ККБ
+  suffix: ККБ
+  description: "Штурмовой шлем скафандра Комитета Корпоративной Безопасности. Этого скафандра боятся лишь те, кто сильно напакостил в корпорации. Если они пришли по вашу душу — разминайте лицо. Встроенный прибор ночного видения включается по желанию и питается от собственной батареи, которая сама медленно подзаряжается. Защищает от перепадов давления и немного — от огня. Произведено в Oboronovich Inc. Все права защищены."
+  components:
+  - type: Sprite
+    sprite: _Oboronovich/Clothing/KKB/OSSN-hardhelmet.rsi
+  - type: NightVision
+    enabled: false
+    relayOverlay: true
+    lightingColor: red
+  - type: PowerCellDraw
+    drawRate: 2
+    useCharge: 20
+  - type: Battery
+    maxCharge: 600
+    startingCharge: 600
+  - type: BatterySelfRecharger
+    autoRechargeRate: 6
+    autoRechargePauseTime: 1
+  - type: ItemToggle
+    predictable: false
+    onUse: false
+    canActivateInhand: false
+    soundActivate:
+      path: /Audio/_Sunrise/Items/Goggles/activate.ogg
+    soundDeactivate:
+      path: /Audio/_Sunrise/Items/Goggles/deactivate.ogg
+    soundFailToActivate:
+      path: /Audio/Machines/button.ogg
+  - type: PressureProtection
+    highPressureMultiplier: 0.08
+    lowPressureMultiplier: 1000
+  - type: FireProtection
+    reduction: 0.10
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.90
+        Slash: 0.90
+        Piercing: 0.90
+        Heat: 0.90
+  - type: Tag
+    tags:
+    - WhitelistChameleon
+
+# ---------- Скафандр ----------
+
+- type: entity
+  parent: [ClothingOuterHardsuitBase, BaseMajorContraband]
+  id: _obor.3-hardsuit
+  name: Штурмовой скафандр ККБ
+  suffix: ККБ
+  description: "Штурмовой скафандр Комитета Корпоративной Безопасности. Этого скафандра боятся лишь те, кто сильно напакостил в корпорации. Если они пришли по вашу душу — разминайте лицо. Надёжно защищает от ударов, порезов, пуль и огня, а особенно хорошо — от радиации и едких веществ. Лёгкая конструкция не сковывает движений: в нём двигаются быстрее обычного. Произведено в Oboronovich Inc. Все права защищены."
+  components:
+  - type: Sprite
+    sprite: _Oboronovich/Clothing/KKB/OSSN-hardsuit.rsi
+  - type: Clothing
+    sprite: _Oboronovich/Clothing/KKB/OSSN-hardsuit.rsi
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.65
+        Slash: 0.55
+        Piercing: 0.45
+        Heat: 0.55
+        Radiation: 0.15
+        Caustic: 0.20
+  - type: ClothingSpeedModifier
+    walkModifier: 1.20
+    sprintModifier: 1.20
+  - type: Pierceable
+    level: Rock
+  - type: ToggleableClothing
+    clothingPrototype: _obor.3-hardhelmet
+  - type: Tag
+    tags:
+    - Hardsuit
+    - WhitelistChameleon
+
+# ---------- Накладки ----------
+
+- type: entity
+  parent: [ClothingNeckBase, BaseMajorContraband]
+  id: _obor.3-vest1
+  name: Лёгкая накладка ККБ
+  suffix: ККБ
+  description: "Лёгкая бронированная накладка Комитета Корпоративной Безопасности. Хорошо защищает от ударов, порезов и огня, от пуль — слабее, зато почти не мешает двигаться. Частично гасит взрывную волну. Oboronovich Inc. Все права защищены."
+  components:
+  - type: Sprite
+    sprite: _Oboronovich/Clothing/KKB/OSSN-vest1.rsi
+  - type: Clothing
+    sprite: _Oboronovich/Clothing/KKB/OSSN-vest1.rsi
+  - type: Pierceable
+    level: Metal
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.55
+        Slash: 0.55
+        Piercing: 0.65
+        Heat: 0.55
+  - type: ExplosionResistance
+    damageCoefficient: 0.80
+
+- type: entity
+  parent: [ClothingNeckBase, BaseMajorContraband]
+  id: _obor.3-vest2
+  name: Укреплённая накладка ККБ
+  suffix: ККБ
+  description: "Укреплённая бронированная накладка Комитета Корпоративной Безопасности. Утолщённые пластины обеспечивают одинаково высокую защиту от ударов, порезов, пуль и огня, но немного замедляют владельца. Частично гасит взрывную волну. Oboronovich Inc. Все права защищены."
+  components:
+  - type: Sprite
+    sprite: _Oboronovich/Clothing/KKB/OSSN-vest2.rsi
+  - type: Clothing
+    sprite: _Oboronovich/Clothing/KKB/OSSN-vest2.rsi
+  - type: Pierceable
+    level: Metal
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.45
+        Slash: 0.45
+        Piercing: 0.45
+        Heat: 0.45
+  - type: ExplosionResistance
+    damageCoefficient: 0.80
+  - type: ClothingSpeedModifier
+    walkModifier: 0.90
+    sprintModifier: 0.90
+
+- type: entity
+  parent: [UnsensoredClothingUniformSkirtBase, BaseMajorContraband]
+  id: _obor.3-uniform
+  name: Униформа ККБ
+  description: "Униформа сотрудников Комитета Корпоративной Безопасности. А это точно не ребрендинг униформы одноимённых красных идиотов? Слегка защищает от порезов, пуль и огня и помогает дольше держаться на ногах в потасовках. Произведено в Oboronovich Inc. Все права защищены."
+  components:
+  - type: Sprite
+    sprite: Clothing/Uniforms/Jumpsuits/Special/operative.rsi
+  - type: Clothing
+    sprite: Clothing/Uniforms/Jumpsuits/Special/operative.rsi
+  - type: Armor
+    modifiers:
+      coefficients:
+        Slash: 0.92
+        Piercing: 0.98
+        Heat: 0.95
+  - type: StaminaResistance
+    damageCoefficient: 0.95
+  # Sunrise added end
+  - type: StaticPrice
+    price: 500

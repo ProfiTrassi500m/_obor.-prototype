@@ -1,0 +1,523 @@
+- type: entity
+  parent: [ClothingHeadHardsuitBase, BaseCentcommContraband]
+  id: _obor.2-hardhelmet2
+  name: Шлем скафандра Департамента ДКС
+  suffix: ДКС
+  description: "Стандартный служебный шлем скафандра Департамента Космической Тюрьмы. Герметичный корпус защищает от перепадов давления, а стекло уберегает глаза от ослепляющих вспышек. Умеренно защищает от порезов, пуль и огня, от тупых ударов — слабее."
+  components:
+  - type: Sprite
+    sprite: _Oboronovich/Clothing/DKC/hardhelmet-2.rsi
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.95
+        Slash: 0.85
+        Piercing: 0.85
+        Heat: 0.85
+  - type: PressureProtection
+    highPressureMultiplier: 0.10
+    lowPressureMultiplier: 1000
+  - type: EyeProtection
+  - type: FlashImmunity
+  - type: Tag
+    tags:
+    - WhitelistChameleon
+
+- type: entity
+  parent: [ClothingHeadHardsuitBase, BaseCentcommContraband]
+  id: _obor.2-hardhelmet4
+  name: Шлем скафандра Департамента ДКС
+  suffix: ДКС
+  description: "Стандартный служебный шлем скафандра Департамента Космической Тюрьмы. Герметичный корпус защищает от перепадов давления, а стекло уберегает глаза от ослепляющих вспышек. Умеренно защищает от порезов, пуль и огня, от тупых ударов — слабее."
+  components:
+  - type: Sprite
+    sprite: _Oboronovich/Clothing/DKC/hardhelmet-4.rsi
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.95
+        Slash: 0.85
+        Piercing: 0.85
+        Heat: 0.85
+  - type: PressureProtection
+    highPressureMultiplier: 0.10
+    lowPressureMultiplier: 1000
+  - type: EyeProtection
+  - type: FlashImmunity
+  - type: Tag
+    tags:
+    - WhitelistChameleon
+
+- type: entity
+  parent: [ClothingHeadHardsuitBase, BaseCentcommContraband]
+  id: _obor.2-hardhelmet5
+  name: Шлем скафандра Департамента ДКС
+  suffix: ДКС
+  description: "Штурмовой шлем скафандра Департамента Космической Тюрьмы. Рассчитан на тяжёлые операции. Герметичный корпус защищает от перепадов давления, а стекло уберегает глаза от ослепляющих вспышек. Умеренно защищает от порезов, пуль и огня, от тупых ударов — слабее."
+  components:
+  - type: Sprite
+    sprite: _Oboronovich/Clothing/DKC/hardhelmet-5.rsi
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.95
+        Slash: 0.85
+        Piercing: 0.85
+        Heat: 0.85
+  - type: PressureProtection
+    highPressureMultiplier: 0.10
+    lowPressureMultiplier: 1000
+  - type: EyeProtection
+  - type: FlashImmunity
+  - type: Tag
+    tags:
+    - WhitelistChameleon
+
+- type: entity
+  parent: [ClothingHeadHardsuitBase, BaseCentcommContraband]
+  id: _obor.2-hardhelmet6
+  name: Шлем скафандра Департамента ДКС
+  suffix: ДКС
+  description: "Штурмовой шлем скафандра Департамента Космической Тюрьмы. Рассчитан на тяжёлые операции. Герметичный корпус защищает от перепадов давления, а стекло уберегает глаза от ослепляющих вспышек. Умеренно защищает от порезов, пуль и огня, от тупых ударов — слабее."
+  components:
+  - type: Sprite
+    sprite: _Oboronovich/Clothing/DKC/hardhelmet-6.rsi
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.95
+        Slash: 0.85
+        Piercing: 0.85
+        Heat: 0.85
+  - type: PressureProtection
+    highPressureMultiplier: 0.10
+    lowPressureMultiplier: 1000
+  - type: EyeProtection
+  - type: FlashImmunity
+  - type: Tag
+    tags:
+    - WhitelistChameleon
+
+- type: entity
+  parent: [ClothingHeadHardsuitBase, BaseCentcommContraband]
+  id: _obor.2-hardhelmet7
+  name: Шлем скафандра Департамента ДКС
+  suffix: ДКС
+  description: "Штурмовой шлем скафандра Департамента Космической Тюрьмы. Рассчитан на тяжёлые операции. Герметичный корпус защищает от перепадов давления, а стекло уберегает глаза от ослепляющих вспышек. Умеренно защищает от порезов, пуль и огня, от тупых ударов — слабее."
+  components:
+  - type: Sprite
+    sprite: _Oboronovich/Clothing/DKC/hardhelmet-7.rsi
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.95
+        Slash: 0.85
+        Piercing: 0.85
+        Heat: 0.85
+  - type: PressureProtection
+    highPressureMultiplier: 0.10
+    lowPressureMultiplier: 1000
+  - type: EyeProtection
+  - type: FlashImmunity
+  - type: Tag
+    tags:
+    - WhitelistChameleon
+
+- type: entity
+  parent: [ClothingHeadHardsuitBase, BaseCentcommContraband]
+  id: _obor.2-hardhelmet8
+  name: Шлем скафандра Департамента ДКС
+  suffix: ДКС
+  description: "Штурмовой шлем скафандра Департамента Космической Тюрьмы. Рассчитан на тяжёлые операции. Герметичный корпус защищает от перепадов давления, а стекло уберегает глаза от ослепляющих вспышек. Умеренно защищает от порезов, пуль и огня, от тупых ударов — слабее."
+  components:
+  - type: Sprite
+    sprite: _Oboronovich/Clothing/DKC/hardhelmet-8.rsi
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.95
+        Slash: 0.85
+        Piercing: 0.85
+        Heat: 0.85
+  - type: PressureProtection
+    highPressureMultiplier: 0.10
+    lowPressureMultiplier: 1000
+  - type: EyeProtection
+  - type: FlashImmunity
+  - type: Tag
+    tags:
+    - WhitelistChameleon
+
+- type: entity
+  parent: [ClothingHeadHardsuitBase, BaseCentcommContraband]
+  id: _obor.2-hardhelmet9
+  name: Шлем скафандра Департамента ДКС
+  suffix: ДКС
+  description: "Штурмовой шлем скафандра Департамента Космической Тюрьмы. Рассчитан на тяжёлые операции. Герметичный корпус защищает от перепадов давления, а стекло уберегает глаза от ослепляющих вспышек. Умеренно защищает от порезов, пуль и огня, от тупых ударов — слабее."
+  components:
+  - type: Sprite
+    sprite: _Oboronovich/Clothing/DKC/hardhelmet-8.rsi
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.95
+        Slash: 0.85
+        Piercing: 0.85
+        Heat: 0.85
+  - type: PressureProtection
+    highPressureMultiplier: 0.10
+    lowPressureMultiplier: 1000
+  - type: EyeProtection
+  - type: FlashImmunity
+  - type: Tag
+    tags:
+    - WhitelistChameleon
+
+# ---------- Скафандры ----------
+
+- type: entity
+  parent: [ClothingOuterHardsuitBase, BaseCentcommContraband]
+  id: _obor.2-hardsuit1
+  name: Продвинутый скафандр Департамента ДКС
+  suffix: ДКС
+  description: "Продвинутый служебный скафандр Департамента Космической Тюрьмы. Современная модификация стандартного служебного скафандра с обновлённой компоновкой. Герметичный скафандр надёжно защищает от ударов, порезов, пуль, огня, радиации и едких веществ, но сковывает движения — в нём заметно тяжелее бегать."
+  components:
+  - type: Sprite
+    sprite: _Oboronovich/Clothing/DKC/hardsuit-1.rsi
+  - type: Clothing
+    sprite: _Oboronovich/Clothing/DKC/hardsuit-1.rsi
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.65
+        Slash: 0.55
+        Piercing: 0.65
+        Heat: 0.55
+        Radiation: 0.25
+        Caustic: 0.40
+  - type: ClothingSpeedModifier
+    walkModifier: 0.70
+    sprintModifier: 0.70
+  - type: ToggleableClothing
+    clothingPrototype: _obor.2-hardhelmet2
+  - type: Tag
+    tags:
+    - Hardsuit
+    - WhitelistChameleon
+
+- type: entity
+  parent: [ClothingOuterHardsuitBase, BaseCentcommContraband]
+  id: _obor.2-hardsuit2
+  name: Служебный скафандр Департамента ДКС
+  suffix: ДКС
+  description: "Служебный скафандр Департамента Космической Тюрьмы. Повседневная экипировка сотрудников для работы в вакууме и в опасных зонах. Герметичный скафандр надёжно защищает от ударов, порезов, пуль, огня, радиации и едких веществ, но сковывает движения — в нём заметно тяжелее бегать."
+  components:
+  - type: Sprite
+    sprite: _Oboronovich/Clothing/DKC/hardsuit-2.rsi
+  - type: Clothing
+    sprite: _Oboronovich/Clothing/DKC/hardsuit-2.rsi
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.65
+        Slash: 0.55
+        Piercing: 0.65
+        Heat: 0.55
+        Radiation: 0.25
+        Caustic: 0.40
+  - type: ClothingSpeedModifier
+    walkModifier: 0.70
+    sprintModifier: 0.70
+  - type: ToggleableClothing
+    clothingPrototype: _obor.2-hardhelmet2
+  - type: Tag
+    tags:
+    - Hardsuit
+    - WhitelistChameleon
+
+- type: entity
+  parent: [ClothingOuterHardsuitBase, BaseCentcommContraband]
+  id: _obor.2-hardsuit4
+  name: Скафандр пилота Департамента ДКС
+  suffix: ДКС
+  description: "Скафандр для пилотов Департамента Космической Тюрьмы. Создан для долгих вылетов и аварийных ситуаций на борту. Герметичный скафандр надёжно защищает от ударов, порезов, пуль, огня, радиации и едких веществ, но сковывает движения — в нём заметно тяжелее бегать."
+  components:
+  - type: Sprite
+    sprite: _Oboronovich/Clothing/DKC/hardsuit-4.rsi
+  - type: Clothing
+    sprite: _Oboronovich/Clothing/DKC/hardsuit-4.rsi
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.65
+        Slash: 0.55
+        Piercing: 0.65
+        Heat: 0.55
+        Radiation: 0.25
+        Caustic: 0.40
+  - type: ClothingSpeedModifier
+    walkModifier: 0.70
+    sprintModifier: 0.70
+  - type: ToggleableClothing
+    clothingPrototype: _obor.2-hardhelmet4
+  - type: Tag
+    tags:
+    - Hardsuit
+    - WhitelistChameleon
+
+- type: entity
+  parent: [ClothingOuterHardsuitBase, BaseCentcommContraband]
+  id: _obor.2-hardsuit5
+  name: Усиленный штурмовой скафандр Департамента ДКС
+  suffix: ДКС
+  description: "Усиленный скафандр для штурмовиков Департамента Космической Тюрьмы. Утолщённые элементы корпуса рассчитаны на тяжёлые операции. Герметичный скафандр надёжно защищает от ударов, порезов, пуль, огня, радиации и едких веществ, но сковывает движения — в нём заметно тяжелее бегать."
+  components:
+  - type: Sprite
+    sprite: _Oboronovich/Clothing/DKC/hardsuit-5.rsi
+  - type: Clothing
+    sprite: _Oboronovich/Clothing/DKC/hardsuit-5.rsi
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.65
+        Slash: 0.55
+        Piercing: 0.65
+        Heat: 0.55
+        Radiation: 0.25
+        Caustic: 0.40
+  - type: ClothingSpeedModifier
+    walkModifier: 0.70
+    sprintModifier: 0.70
+  - type: ToggleableClothing
+    clothingPrototype: _obor.2-hardhelmet5
+  - type: Tag
+    tags:
+    - Hardsuit
+    - WhitelistChameleon
+
+- type: entity
+  parent: [ClothingOuterHardsuitBase, BaseCentcommContraband]
+  id: _obor.2-hardsuit6
+  name: Штурмовой скафандр Департамента ДКС
+  suffix: ДКС
+  description: "Скафандр для штурмовиков Департамента Космической Тюрьмы. Стандартная экипировка штурмовых групп. Герметичный скафандр надёжно защищает от ударов, порезов, пуль, огня, радиации и едких веществ, но сковывает движения — в нём заметно тяжелее бегать."
+  components:
+  - type: Sprite
+    sprite: _Oboronovich/Clothing/DKC/hardsuit-6.rsi
+  - type: Clothing
+    sprite: _Oboronovich/Clothing/DKC/hardsuit-6.rsi
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.65
+        Slash: 0.55
+        Piercing: 0.65
+        Heat: 0.55
+        Radiation: 0.25
+        Caustic: 0.40
+  - type: ClothingSpeedModifier
+    walkModifier: 0.70
+    sprintModifier: 0.70
+  - type: ToggleableClothing
+    clothingPrototype: _obor.2-hardhelmet6
+  - type: Tag
+    tags:
+    - Hardsuit
+    - WhitelistChameleon
+
+- type: entity
+  parent: [ClothingOuterHardsuitBase, BaseCentcommContraband]
+  id: _obor.2-hardsuit7
+  name: Штурмовой скафандр Департамента ДКС
+  suffix: ДКС
+  description: "Скафандр для штурмовиков Департамента Космической Тюрьмы. Стандартная экипировка штурмовых групп. Герметичный скафандр надёжно защищает от ударов, порезов, пуль, огня, радиации и едких веществ, но сковывает движения — в нём заметно тяжелее бегать."
+  components:
+  - type: Sprite
+    sprite: _Oboronovich/Clothing/DKC/hardsuit-7.rsi
+  - type: Clothing
+    sprite: _Oboronovich/Clothing/DKC/hardsuit-7.rsi
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.65
+        Slash: 0.55
+        Piercing: 0.65
+        Heat: 0.55
+        Radiation: 0.25
+        Caustic: 0.40
+  - type: ClothingSpeedModifier
+    walkModifier: 0.70
+    sprintModifier: 0.70
+  - type: ToggleableClothing
+    clothingPrototype: _obor.2-hardhelmet7
+  - type: Tag
+    tags:
+    - Hardsuit
+    - WhitelistChameleon
+
+- type: entity
+  parent: [ClothingOuterHardsuitBase, BaseCentcommContraband]
+  id: _obor.2-hardsuit8
+  name: Тяжёлый штурмовой скафандр Департамента ДКС
+  suffix: ДКС
+  description: "Массивный скафандр для штурмовиков Департамента Космической Тюрьмы. Предназначен для прорыва в самых опасных зонах. Герметичный скафандр надёжно защищает от ударов, порезов, пуль, огня, радиации и едких веществ, но сковывает движения — в нём заметно тяжелее бегать."
+  components:
+  - type: Sprite
+    sprite: _Oboronovich/Clothing/DKC/hardsuit-8.rsi
+  - type: Clothing
+    sprite: _Oboronovich/Clothing/DKC/hardsuit-8.rsi
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.65
+        Slash: 0.55
+        Piercing: 0.65
+        Heat: 0.55
+        Radiation: 0.25
+        Caustic: 0.40
+  - type: ClothingSpeedModifier
+    walkModifier: 0.70
+    sprintModifier: 0.70
+  - type: ToggleableClothing
+    clothingPrototype: _obor.2-hardhelmet8
+  - type: Tag
+    tags:
+    - Hardsuit
+    - WhitelistChameleon
+
+- type: entity
+  parent: [ClothingOuterHardsuitBase, BaseCentcommContraband]
+  id: _obor.2-hardsuit9
+  name: Рейнджерский штурмовой скафандр Департамента ДКС
+  suffix: ДКС
+  description: "Скафандр для штурмовиков-рейнджеров Департамента Космической Тюрьмы. Рассчитан на дальние рейды и разведку в опасных зонах. Герметичный скафандр надёжно защищает от ударов, порезов, пуль, огня, радиации и едких веществ, но сковывает движения — в нём заметно тяжелее бегать."
+  components:
+  - type: Sprite
+    sprite: _Oboronovich/Clothing/DKC/hardsuit-9.rsi
+  - type: Clothing
+    sprite: _Oboronovich/Clothing/DKC/hardsuit-9.rsi
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.65
+        Slash: 0.55
+        Piercing: 0.65
+        Heat: 0.55
+        Radiation: 0.25
+        Caustic: 0.40
+  - type: ClothingSpeedModifier
+    walkModifier: 0.70
+    sprintModifier: 0.70
+  - type: ToggleableClothing
+    clothingPrototype: _obor.2-hardhelmet9
+  - type: Tag
+    tags:
+    - Hardsuit
+    - WhitelistChameleon
+- type: entity
+  parent: [ClothingEyesBase, ShowSecurityIcons, ShowMedicalIcons, BaseCentcommContraband] # Fish-edit
+  id: _obor.2-glasses1
+  name: Служебные очки Департамента ДКС
+  suffix: ДКС
+  description: "Служебные очки со встроенным HUD для Департамента Космической Тюрьмы. Показывают должности, статус розыска, наличие импланта защиты разума и состояние здоровья окружающих, а по желанию включают тепловизор. Защищают глаза от ярких вспышек."
+  components:
+  - type: Sprite
+    sprite: _Oboronovich/Clothing/DKC/glasses-1.rsi
+  - type: Clothing
+    sprite: _Oboronovich/Clothing/DKC/glasses-1.rsi
+  - type: ToggleClothing
+    action: ActionToggleThermalVision
+    disableOnUnequip: true
+    targetSlot: eyes
+  # Fish-start - температурная оптика очков-хамелеона и согласование приборов.
+  - type: ComponentToggler
+    parent: true
+    components:
+    - type: FishThermalVision
+  - type: FishVisionDevice
+  - type: FlashImmunity
+  - type: ShowJobIcons
+  - type: ShowCriminalRecordIcons
+  - type: ShowMindShieldIcons
+  - type: EyeProtection
+    protectionTime: 5
+
+# ---------- Комбинезоны ----------
+
+- type: entity
+  parent: [ClothingUniformSkirtBase, BaseCentcommContraband]
+  id: _obor.2-uniform1
+  name: Защитный комбинезон Департамента ДКС
+  suffix: ДКС
+  description: "Защитный комбинезон Департамента Космической Тюрьмы. Плотная форма с бронированными вставками на сгибах. Слегка защищает от ударов, порезов и огня, а от пуль — чуть лучше. Рассчитана на ношение под бронёй."
+  components:
+  - type: Sprite
+    sprite: _Oboronovich/Clothing/DKC/uniform1.rsi
+  - type: Clothing
+    sprite: _Oboronovich/Clothing/DKC/uniform1.rsi
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.95
+        Slash: 0.95
+        Piercing: 0.90
+        Heat: 0.95
+
+- type: entity
+  parent: [ClothingUniformSkirtBase, BaseCentcommContraband]
+  id: _obor.2-uniform2
+  name: Защитный комбинезон Департамента ДКС
+  suffix: ДКС
+  description: "Защитный комбинезон Департамента Космической Тюрьмы. Плотная форма с бронированными вставками на сгибах. Слегка защищает от ударов, порезов и огня, а от пуль — чуть лучше. Рассчитана на ношение под бронёй."
+  components:
+  - type: Sprite
+    sprite: _Oboronovich/Clothing/DKC/uniform2.rsi
+  - type: Clothing
+    sprite: _Oboronovich/Clothing/DKC/uniform2.rsi
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.95
+        Slash: 0.95
+        Piercing: 0.90
+        Heat: 0.95
+
+- type: entity
+  parent: [ClothingUniformSkirtBase, BaseCentcommContraband]
+  id: _obor.2-uniform3
+  name: Защитный комбинезон Департамента ДКС
+  suffix: ДКС
+  description: "Защитный комбинезон Департамента Космической Тюрьмы. Плотная форма с бронированными вставками на сгибах. Слегка защищает от ударов, порезов и огня, а от пуль — чуть лучше. Рассчитана на ношение под бронёй."
+  components:
+  - type: Sprite
+    sprite: _Oboronovich/Clothing/DKC/uniform3.rsi
+  - type: Clothing
+    sprite: _Oboronovich/Clothing/DKC/uniform3.rsi
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.95
+        Slash: 0.95
+        Piercing: 0.90
+        Heat: 0.95
+
+- type: entity
+  parent: [ClothingUniformSkirtBase, BaseCentcommContraband]
+  id: _obor.2-uniform4
+  name: Защитный комбинезон Департамента ДКС
+  suffix: ДКС
+  description: "Защитный комбинезон Департамента Космической Тюрьмы. Плотная форма с бронированными вставками на сгибах. Слегка защищает от ударов, порезов и огня, а от пуль — чуть лучше. Рассчитана на ношение под бронёй."
+  components:
+  - type: Sprite
+    sprite: _Oboronovich/Clothing/DKC/uniform4.rsi
+  - type: Clothing
+    sprite: _Oboronovich/Clothing/DKC/uniform4.rsi
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.95
+        Slash: 0.95
+        Piercing: 0.90
+        Heat: 0.95
+#_Sunrise/Objects/Misc/id_cards.rsi
+#_Fish/Interface/Misc/job_icons.rsi

@@ -1,0 +1,803 @@
+- type: entity
+  parent: [ClothingHeadHardsuitBase, BaseCentcommContraband]
+  id: _obor.1-silver-hardhelmet1
+  name: Шлем скафандра ДСРПУ
+  suffix: ДСРПУ
+  description: "Шлем скафандра отряда Silver Департамента Спасательно-Реанимационных Платных Услуг. Герметичный корпус защищает от перепадов давления, а стекло уберегает глаза от ослепляющих вспышек. Умеренно защищает от порезов, пуль и огня, от тупых ударов — слабее. Oboronovich Inc. Все права защищены."
+  components:
+  - type: Sprite
+    sprite: _Oboronovich/Clothing/DSPRY/silver-hardhelmet.rsi
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.95
+        Slash: 0.85
+        Piercing: 0.85
+        Heat: 0.85
+  - type: PressureProtection
+    highPressureMultiplier: 0.10
+    lowPressureMultiplier: 1000
+  - type: EyeProtection
+  - type: FlashImmunity
+  - type: Tag
+    tags:
+    - WhitelistChameleon
+
+# ---------- Скафандры ----------
+
+- type: entity
+  parent: [ClothingOuterHardsuitBase, BaseCentcommContraband]
+  id: _obor.1-silver-hardsuit1
+  name: Скафандр ДСРПУ
+  suffix: ДСРПУ
+  description: "Скафандр отряда Silver Департамента Спасательно-Реанимационных Платных Услуг. Прочный герметичный скафандр для работы в самых неприятных условиях: надёжно защищает от ударов, порезов, пуль, огня, радиации и едких веществ. За безопасность приходится платить подвижностью — в нём заметно тяжелее бегать. Oboronovich Inc. Все права защищены."
+  components:
+  - type: Sprite
+    sprite: _Oboronovich/Clothing/DSPRY/silver-hardsuit.rsi
+  - type: Clothing
+    sprite: _Oboronovich/Clothing/DSPRY/silver-hardsuit.rsi
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.65
+        Slash: 0.55
+        Piercing: 0.65
+        Heat: 0.55
+        Radiation: 0.25
+        Caustic: 0.40
+  - type: ClothingSpeedModifier
+    walkModifier: 0.70
+    sprintModifier: 0.70
+  - type: ToggleableClothing
+    clothingPrototype: _obor.1-silver-hardhelmet1
+  - type: Tag
+    tags:
+    - Hardsuit
+    - WhitelistChameleon
+
+# ---------- Накладки ----------
+
+- type: entity
+  parent: [ClothingNeckBase, BaseCentcommContraband]
+  id: _obor.1-silver-vest1
+  name: Классическая накладка ДСРПУ
+  suffix: ДСРПУ
+  description: "Бронированная накладка отряда Silver Департамента Спасательно-Реанимационных Платных Услуг. Классическая модель с равномерной защитой от ударов, порезов, пуль и огня. Подходит для любой задачи, хотя специализированные варианты в своей области её превосходят. Частично гасит взрывную волну. Oboronovich Inc. Все права защищены."
+  components:
+  - type: Sprite
+    sprite: _Oboronovich/Clothing/DSPRY/silver-vest1.rsi
+  - type: Clothing
+    sprite: _Oboronovich/Clothing/DSPRY/silver-vest1.rsi
+  - type: Pierceable
+    level: Metal
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.65
+        Slash: 0.65
+        Piercing: 0.65
+        Heat: 0.65
+  - type: ExplosionResistance
+    damageCoefficient: 0.80
+
+- type: entity
+  parent: [ClothingNeckBase, BaseCentcommContraband]
+  id: _obor.1-silver-vest2
+  name: Противопульная накладка ДСРПУ
+  suffix: ДСРПУ
+  description: "Противопульная бронированная накладка отряда Silver Департамента Спасательно-Реанимационных Платных Услуг. Усиленные пластины рассчитаны прежде всего на пули и прочие колющие снаряды. От ударов и порезов защищает несколько слабее. Частично гасит взрывную волну. Oboronovich Inc. Все права защищены."
+  components:
+  - type: Sprite
+    sprite: _Oboronovich/Clothing/DSPRY/silver-vest2.rsi
+  - type: Clothing
+    sprite: _Oboronovich/Clothing/DSPRY/silver-vest2.rsi
+  - type: Pierceable
+    level: Metal
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.75
+        Slash: 0.75
+        Piercing: 0.45
+        Heat: 0.75
+  - type: ExplosionResistance
+    damageCoefficient: 0.80
+
+- type: entity
+  parent: [ClothingNeckBase, BaseCentcommContraband]
+  id: _obor.1-silver-vest3
+  name: Противоударная накладка ДСРПУ
+  suffix: ДСРПУ
+  description: "Противоударная бронированная накладка отряда Silver Департамента Спасательно-Реанимационных Платных Услуг. Амортизирующие вставки лучше всего гасят тупые удары, а от порезов, пуль и огня накладка защищает умеренно. Частично гасит взрывную волну. Oboronovich Inc. Все права защищены."
+  components:
+  - type: Sprite
+    sprite: _Oboronovich/Clothing/DSPRY/silver-vest3.rsi
+  - type: Clothing
+    sprite: _Oboronovich/Clothing/DSPRY/silver-vest3.rsi
+  - type: Pierceable
+    level: Metal
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.45
+        Slash: 0.55
+        Piercing: 0.65
+        Heat: 0.65
+  - type: ExplosionResistance
+    damageCoefficient: 0.80
+
+- type: entity
+  parent: [ClothingNeckBase, BaseCentcommContraband]
+  id: _obor.1-silver-vest4
+  name: Усиленная накладка ДСРПУ
+  suffix: ДСРПУ
+  description: "Усиленная бронированная накладка отряда Silver Департамента Спасательно-Реанимационных Платных Услуг. Утолщённые пластины обеспечивают одинаково высокую защиту от ударов, порезов, пуль и огня. Сильнее обычной накладки, но не ограничивает движений. Частично гасит взрывную волну. Oboronovich Inc. Все права защищены."
+  components:
+  - type: Sprite
+    sprite: _Oboronovich/Clothing/DSPRY/silver-vest4.rsi
+  - type: Clothing
+    sprite: _Oboronovich/Clothing/DSPRY/silver-vest4.rsi
+  - type: Pierceable
+    level: Metal
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.55
+        Slash: 0.55
+        Piercing: 0.55
+        Heat: 0.55
+  - type: ExplosionResistance
+    damageCoefficient: 0.80
+
+- type: entity
+  parent: [ClothingNeckBase, BaseCentcommContraband]
+  id: _obor.1-silver-vest5
+  name: Тяжёлая накладка ДСРПУ
+  suffix: ДСРПУ
+  description: "Тяжёлая бронированная накладка отряда Silver Департамента Спасательно-Реанимационных Платных Услуг. Самая прочная накладка в линейке: массивные многослойные пластины серьёзно защищают от любого урона, а от взрывов спасают особенно хорошо. Из-за огромного веса владелец двигается заметно медленнее. Oboronovich Inc. Все права защищены."
+  components:
+  - type: Sprite
+    sprite: _Oboronovich/Clothing/DSPRY/silver-vest5.rsi
+  - type: Clothing
+    sprite: _Oboronovich/Clothing/DSPRY/silver-vest5.rsi
+  - type: Pierceable
+    level: Metal
+  - type: ClothingSpeedModifier
+    walkModifier: 0.60
+    sprintModifier: 0.60
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.45
+        Slash: 0.45
+        Piercing: 0.35
+        Heat: 0.40
+  - type: ExplosionResistance
+    damageCoefficient: 0.30
+
+- type: entity
+  parent: [ClothingNeckBase, BaseCentcommContraband]
+  id: _obor.1-silver-vest6
+  name: Скаутская накладка ДСРПУ
+  suffix: ДСРПУ
+  description: "Скаутская бронированная накладка отряда Silver Департамента Спасательно-Реанимационных Платных Услуг. Облегчённая модель для быстрых вылазок: слегка защищает от ударов, порезов и огня, от пуль — заметно лучше, а главное, совсем не стесняет движений — владелец бегает быстрее обычного. Частично гасит взрывную волну. Oboronovich Inc. Все права защищены."
+  components:
+  - type: Sprite
+    sprite: _Oboronovich/Clothing/DSPRY/silver-vest6.rsi
+  - type: Clothing
+    sprite: _Oboronovich/Clothing/DSPRY/silver-vest6.rsi
+  - type: Pierceable
+    level: Metal
+  - type: ClothingSpeedModifier
+    walkModifier: 1.15
+    sprintModifier: 1.15
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.85
+        Slash: 0.85
+        Piercing: 0.65
+        Heat: 0.85
+  - type: ExplosionResistance
+    damageCoefficient: 0.80
+
+# ---------- Шлемы ----------
+
+- type: entity
+  parent: [ClothingHeadHelmetMerc, BaseCentcommContraband]
+  id: _obor.1-silver-helmet1
+  name: Баллистический синий шлем ДСРПУ
+  suffix: ДСРПУ
+  description: "Баллистический шлем синего цвета отряда Silver Департамента Спасательно-Реанимационных Платных Услуг. Заметно защищает голову от ударов, порезов, пуль и огня, а также слегка от радиации. Полностью закрывает волосы. Oboronovich Inc. Все права защищены."
+  components:
+  - type: Sprite
+    sprite: _Oboronovich/Clothing/DSPRY/silver-helmet1.rsi
+  - type: Clothing
+    sprite: _Oboronovich/Clothing/DSPRY/silver-helmet1.rsi
+  - type: HideLayerClothing
+    layers:
+      Hair: HEAD
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.80
+        Slash: 0.75
+        Piercing: 0.75
+        Heat: 0.70
+        Radiation: 0.80
+        Caustic: 0.95
+
+- type: entity
+  parent: [ClothingHeadHelmetMerc, BaseCentcommContraband]
+  id: _obor.1-silver-helmet2
+  name: Баллистический белый шлем ДСРПУ
+  suffix: ДСРПУ
+  description: "Баллистический шлем белого цвета отряда Silver Департамента Спасательно-Реанимационных Платных Услуг. Заметно защищает голову от ударов, порезов, пуль и огня, а также слегка от радиации. Полностью закрывает волосы. Oboronovich Inc. Все права защищены."
+  components:
+  - type: Sprite
+    sprite: _Oboronovich/Clothing/DSPRY/silver-helmet2.rsi
+  - type: Clothing
+    sprite: _Oboronovich/Clothing/DSPRY/silver-helmet2.rsi
+  - type: HideLayerClothing
+    layers:
+      Hair: HEAD
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.80
+        Slash: 0.75
+        Piercing: 0.75
+        Heat: 0.70
+        Radiation: 0.80
+        Caustic: 0.95
+
+- type: entity
+  parent: [ClothingHeadHelmetMerc, BaseCentcommContraband]
+  id: _obor.1-silver-helmet3
+  name: Противоударный белый шлем ДСРПУ
+  suffix: ДСРПУ
+  description: "Противоударный шлем белого цвета отряда Silver Департамента Спасательно-Реанимационных Платных Услуг. Лучше баллистической модели защищает от ударов, порезов и огня, но уступает ей в защите от пуль. Частично защищает от радиации и едких веществ. Полностью закрывает волосы. Oboronovich Inc. Все права защищены."
+  components:
+  - type: Sprite
+    sprite: _Oboronovich/Clothing/DSPRY/silver-helmet3.rsi
+  - type: Clothing
+    sprite: _Oboronovich/Clothing/DSPRY/silver-helmet3.rsi
+  - type: HideLayerClothing
+    layers:
+      Hair: HEAD
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.60
+        Slash: 0.60
+        Piercing: 0.80
+        Heat: 0.60
+        Radiation: 0.80
+        Caustic: 0.95
+
+- type: entity
+  parent: [ClothingHeadHelmetMerc, BaseCentcommContraband]
+  id: _obor.1-silver-helmet4
+  name: Противоударный синий шлем ДСРПУ
+  suffix: ДСРПУ
+  description: "Противоударный шлем синего цвета отряда Silver Департамента Спасательно-Реанимационных Платных Услуг. Лучше баллистической модели защищает от ударов, порезов и огня, но уступает ей в защите от пуль. Частично защищает от радиации и едких веществ. Полностью закрывает волосы. Oboronovich Inc. Все права защищены."
+  components:
+  - type: Sprite
+    sprite: _Oboronovich/Clothing/DSPRY/silver-helmet4.rsi
+  - type: Clothing
+    sprite: _Oboronovich/Clothing/DSPRY/silver-helmet4.rsi
+  - type: HideLayerClothing
+    layers:
+      Hair: HEAD
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.60
+        Slash: 0.60
+        Piercing: 0.80
+        Heat: 0.60
+        Radiation: 0.80
+        Caustic: 0.95
+
+# ---------- Разгрузки ----------
+
+- type: entity
+  parent: [ClothingBeltStorageBase, BaseCentcommContraband]
+  id: _obor.1-silver-belt1
+  name: Белая боевая разгрузка ДСРПУ
+  suffix: ДСРПУ
+  description: "Белая боевая разгрузка отряда Silver Департамента Спасательно-Реанимационных Платных Услуг. Вместительная разгрузка с удобными кармашками для оружия, магазинов и патронов. Всё необходимое для боя всегда под рукой. Oboronovich Inc. Все права защищены."
+  components:
+  - type: Sprite
+    sprite: _Oboronovich/Clothing/DSPRY/silver-belt1.rsi
+  - type: Clothing
+    sprite: _Oboronovich/Clothing/DSPRY/silver-belt1.rsi
+  - type: Storage
+    maxItemSize: Huge
+    grid:
+    - 0,0,3,3
+    whitelist:
+      components:
+      - Gun
+      - BallisticAmmoProvider
+      - CartridgeAmmo
+  - type: Item
+    size: Ginormous
+    shape:
+    - 0,0,4,2
+  - type: StaticPrice
+    price: 500
+
+- type: entity
+  parent: [ClothingBeltStorageBase, BaseCentcommContraband]
+  id: _obor.1-silver-belt2
+  name: Синяя боевая разгрузка ДСРПУ
+  suffix: ДСРПУ
+  description: "Синяя боевая разгрузка отряда Silver Департамента Спасательно-Реанимационных Платных Услуг. Вместительная разгрузка с удобными кармашками для оружия, магазинов и патронов. Всё необходимое для боя всегда под рукой. Oboronovich Inc. Все права защищены."
+  components:
+  - type: Sprite
+    sprite: _Oboronovich/Clothing/DSPRY/silver-belt2.rsi
+  - type: Clothing
+    sprite: _Oboronovich/Clothing/DSPRY/silver-belt2.rsi
+  - type: Storage
+    maxItemSize: Huge
+    grid:
+    - 0,0,3,3
+    whitelist:
+      components:
+      - Gun
+      - BallisticAmmoProvider
+      - CartridgeAmmo
+  - type: Item
+    size: Ginormous
+    shape:
+    - 0,0,4,2
+  - type: StaticPrice
+    price: 500
+
+# ---------- Костюмы ----------
+
+- type: entity
+  parent: [ClothingUniformSkirtBase, BaseCentcommContraband]
+  id: _obor.1-silver-uniform1
+  name: Защитный костюм ДСРПУ
+  suffix: ДСРПУ
+  description: "Защитный костюм отряда Silver Департамента Спасательно-Реанимационных Платных Услуг. Плотная форма с бронированными вставками на сгибах. Слегка защищает от ударов, порезов и огня, а от пуль — чуть лучше. Рассчитан на ношение под бронёй. Oboronovich Inc. Все права защищены."
+  components:
+  - type: Sprite
+    sprite: _Oboronovich/Clothing/DSPRY/silver-uniform1.rsi
+  - type: Clothing
+    sprite: _Oboronovich/Clothing/DSPRY/silver-uniform1.rsi
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.95
+        Slash: 0.95
+        Piercing: 0.90
+        Heat: 0.95
+
+- type: entity
+  parent: [ClothingUniformSkirtBase, BaseCentcommContraband]
+  id: _obor.1-silver-uniform2
+  name: Стандартный костюм ДСРПУ
+  suffix: ДСРПУ
+  description: "Стандартный костюм отряда Silver Департамента Спасательно-Реанимационных Платных Услуг. Повседневная форма сотрудников с усиленной тканью. Немного защищает от ударов, порезов, пуль и огня. Рассчитан на ношение под бронёй. Oboronovich Inc. Все права защищены."
+  components:
+  - type: Sprite
+    sprite: _Oboronovich/Clothing/DSPRY/silver-uniform2.rsi
+  - type: Clothing
+    sprite: _Oboronovich/Clothing/DSPRY/silver-uniform2.rsi
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.95
+        Slash: 0.95
+        Piercing: 0.95
+        Heat: 0.95
+
+#======================================================================
+#  ОТРЯД PLATINUM
+#======================================================================
+
+# ---------- Шлемы скафандров ----------
+
+- type: entity
+  parent: ClothingHeadHardsuitBase
+  id: _obor.1-platinum-hardhelmet1
+  name: Шлем скафандра ДСРПУ
+  suffix: ДСРПУ
+  description: "Шлем скафандра отряда Platinum Департамента Спасательно-Реанимационных Платных Услуг. Герметичный шлем штурмового скафандра. Заметно защищает от перепадов давления, а также от ударов, порезов, пуль и огня. Oboronovich Inc. Все права защищены."
+  components:
+  - type: Sprite
+    sprite: _Oboronovich/Clothing/DSPRY/platinum-hardhelmet1.rsi
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.80
+        Slash: 0.80
+        Piercing: 0.80
+        Heat: 0.80
+  - type: PressureProtection
+    highPressureMultiplier: 0.10
+    lowPressureMultiplier: 1000
+  - type: EyeProtection
+  - type: FlashImmunity
+  - type: Tag
+    tags:
+    - WhitelistChameleon
+
+- type: entity
+  parent: ClothingHeadHardsuitBase
+  id: _obor.1-platinum-hardhelmet2
+  name: Шлем скафандра ДСРПУ
+  suffix: ДСРПУ
+  description: "Шлем скафандра отряда Platinum Департамента Спасательно-Реанимационных Платных Услуг. Герметичный шлем штурмового скафандра. Заметно защищает от перепадов давления, а также от ударов, порезов, пуль и огня. Oboronovich Inc. Все права защищены."
+  components:
+  - type: Sprite
+    sprite: _Oboronovich/Clothing/DSPRY/platinum-hardhelmet2.rsi
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.80
+        Slash: 0.80
+        Piercing: 0.80
+        Heat: 0.80
+  - type: PressureProtection
+    highPressureMultiplier: 0.10
+    lowPressureMultiplier: 1000
+  - type: EyeProtection
+  - type: FlashImmunity
+  - type: Tag
+    tags:
+    - WhitelistChameleon
+
+# ---------- Скафандры ----------
+
+- type: entity
+  parent: [ClothingOuterHardsuitBase, BaseCentcommContraband]
+  id: _obor.1-platinum-hardsuit1
+  name: Штурмовой элитный скафандр ДСРПУ
+  suffix: ДСРПУ
+  description: "Штурмовой элитный скафандр отряда Platinum Департамента Спасательно-Реанимационных Платных Услуг. Элитный скафандр штурмовых групп с усиленной бронёй. Защищает от ударов, порезов, пуль, огня и особенно хорошо — от радиации и едких веществ. Немного ограничивает подвижность. Oboronovich Inc. Все права защищены."
+  components:
+  - type: Sprite
+    sprite: _Oboronovich/Clothing/DSPRY/platinum-hardsuit1.rsi
+  - type: Clothing
+    sprite: _Oboronovich/Clothing/DSPRY/platinum-hardsuit1.rsi
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.55
+        Slash: 0.45
+        Piercing: 0.55
+        Heat: 0.45
+        Radiation: 0.15
+        Caustic: 0.30
+  - type: ClothingSpeedModifier
+    walkModifier: 0.90
+    sprintModifier: 0.90
+  - type: ToggleableClothing
+    clothingPrototype: _obor.1-platinum-hardhelmet1
+  - type: Tag
+    tags:
+    - Hardsuit
+    - WhitelistChameleon
+
+- type: entity
+  parent: [ClothingOuterHardsuitBase, BaseCentcommContraband]
+  id: _obor.1-platinum-hardsuit2
+  name: Штурмовой элитный скафандр ДСРПУ
+  suffix: ДСРПУ
+  description: "Штурмовой элитный скафандр отряда Platinum Департамента Спасательно-Реанимационных Платных Услуг. Облегчённая модификация элитного скафандра штурмовых групп с приводами на суставах. Защищает от ударов, порезов, пуль, огня и особенно хорошо — от радиации и едких веществ, а владелец при этом двигается быстрее обычного. Oboronovich Inc. Все права защищены."
+  components:
+  - type: Sprite
+    sprite: _Oboronovich/Clothing/DSPRY/platinum-hardsuit2.rsi
+  - type: Clothing
+    sprite: _Oboronovich/Clothing/DSPRY/platinum-hardsuit2.rsi
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.55
+        Slash: 0.45
+        Piercing: 0.55
+        Heat: 0.45
+        Radiation: 0.15
+        Caustic: 0.30
+  - type: ClothingSpeedModifier
+    walkModifier: 1.20
+    sprintModifier: 1.20
+  - type: ToggleableClothing
+    clothingPrototype: _obor.1-platinum-hardhelmet2
+  - type: Tag
+    tags:
+    - Hardsuit
+    - WhitelistChameleon
+
+# ---------- Накладки ----------
+
+- type: entity
+  parent: [ClothingNeckBase, BaseCentcommContraband]
+  id: _obor.1-platinum-vest1
+  name: Классическая накладка ДСРПУ
+  suffix: ДСРПУ
+  description: "Бронированная накладка отряда Platinum Департамента Спасательно-Реанимационных Платных Услуг. Классическая модель с равномерной защитой от ударов, порезов, пуль и огня. Подходит для любой задачи. Частично гасит взрывную волну. Oboronovich Inc. Все права защищены."
+  components:
+  - type: Sprite
+    sprite: _Oboronovich/Clothing/DSPRY/platinum-vest1.rsi
+  - type: Clothing
+    sprite: _Oboronovich/Clothing/DSPRY/platinum-vest1.rsi
+  - type: Pierceable
+    level: Metal
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.65
+        Slash: 0.65
+        Piercing: 0.65
+        Heat: 0.65
+  - type: ExplosionResistance
+    damageCoefficient: 0.80
+
+- type: entity
+  parent: [ClothingNeckBase, BaseCentcommContraband]
+  id: _obor.1-platinum-vest2
+  name: Противопульная накладка ДСРПУ
+  suffix: ДСРПУ
+  description: "Противопульная бронированная накладка отряда Platinum Департамента Спасательно-Реанимационных Платных Услуг. Керамические пластины рассчитаны на то, чтобы остановить пулю. От ударов, порезов и огня защищает умеренно. Частично гасит взрывную волну. Oboronovich Inc. Все права защищены."
+  components:
+  - type: Sprite
+    sprite: _Oboronovich/Clothing/DSPRY/platinum-vest2.rsi
+  - type: Clothing
+    sprite: _Oboronovich/Clothing/DSPRY/platinum-vest2.rsi
+  - type: Pierceable
+    level: Metal
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.65
+        Slash: 0.65
+        Piercing: 0.35
+        Heat: 0.65
+  - type: ExplosionResistance
+    damageCoefficient: 0.80
+
+- type: entity
+  parent: [ClothingNeckBase, BaseCentcommContraband]
+  id: _obor.1-platinum-vest3
+  name: Средняя накладка ДСРПУ
+  suffix: ДСРПУ
+  description: "Средняя бронированная накладка отряда Platinum Департамента Спасательно-Реанимационных Платных Услуг. Лучше всего гасит тупые удары, а от порезов, пуль и огня защищает чуть слабее. Частично гасит взрывную волну. Oboronovich Inc. Все права защищены."
+  components:
+  - type: Sprite
+    sprite: _Oboronovich/Clothing/DSPRY/platinum-vest3.rsi
+  - type: Clothing
+    sprite: _Oboronovich/Clothing/DSPRY/platinum-vest3.rsi
+  - type: Pierceable
+    level: Metal
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.35
+        Slash: 0.45
+        Piercing: 0.45
+        Heat: 0.45
+  - type: ExplosionResistance
+    damageCoefficient: 0.80
+
+- type: entity
+  parent: [ClothingNeckBase, BaseCentcommContraband]
+  id: _obor.1-platinum-vest4
+  name: Усиленная накладка ДСРПУ
+  suffix: ДСРПУ
+  description: "Усиленная бронированная накладка отряда Platinum Департамента Спасательно-Реанимационных Платных Услуг. Утолщённые пластины хорошо защищают от порезов, огня и ударов, а от пуль — особенно надёжно. Частично гасит взрывную волну. Oboronovich Inc. Все права защищены."
+  components:
+  - type: Sprite
+    sprite: _Oboronovich/Clothing/DSPRY/platinum-vest4.rsi
+  - type: Clothing
+    sprite: _Oboronovich/Clothing/DSPRY/platinum-vest4.rsi
+  - type: Pierceable
+    level: Metal
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.45
+        Slash: 0.45
+        Piercing: 0.35
+        Heat: 0.45
+  - type: ExplosionResistance
+    damageCoefficient: 0.80
+
+# ---------- Шлемы ----------
+
+- type: entity
+  parent: [ClothingHeadHelmetMerc, BaseCentcommContraband]
+  id: _obor.1-platinum-helmet1
+  name: Штурмовой шлем ДСРПУ
+  suffix: ДСРПУ
+  description: "Штурмовой шлем отряда Platinum Департамента Спасательно-Реанимационных Платных Услуг. Сильнее всего защищает от ударов, порезов и огня, от пуль — чуть слабее. Частично защищает от радиации и едких веществ. Полностью закрывает волосы. Oboronovich Inc. Все права защищены."
+  components:
+  - type: Sprite
+    sprite: _Oboronovich/Clothing/DSPRY/platinum-helmet1.rsi
+  - type: Clothing
+    sprite: _Oboronovich/Clothing/DSPRY/platinum-helmet1.rsi
+  - type: HideLayerClothing
+    layers:
+      Hair: HEAD
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.60
+        Slash: 0.60
+        Piercing: 0.80
+        Heat: 0.60
+        Radiation: 0.80
+        Caustic: 0.95
+
+- type: entity
+  parent: [ClothingHeadHelmetMerc, BaseCentcommContraband]
+  id: _obor.1-platinum-helmet2
+  name: Штурмовой шлем ДСРПУ
+  suffix: ДСРПУ
+  description: "Штурмовой шлем отряда Platinum Департамента Спасательно-Реанимационных Платных Услуг. Сильнее всего защищает от ударов, порезов и огня, от пуль — чуть слабее. Частично защищает от радиации и едких веществ. Полностью закрывает волосы. Oboronovich Inc. Все права защищены."
+  components:
+  - type: Sprite
+    sprite: _Oboronovich/Clothing/DSPRY/platinum-helmet2.rsi
+  - type: Clothing
+    sprite: _Oboronovich/Clothing/DSPRY/platinum-helmet2.rsi
+  - type: HideLayerClothing
+    layers:
+      Hair: HEAD
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.60
+        Slash: 0.60
+        Piercing: 0.80
+        Heat: 0.60
+        Radiation: 0.80
+        Caustic: 0.95
+
+# ---------- Разгрузки ----------
+
+- type: entity
+  parent: [ClothingBeltStorageBase, BaseCentcommContraband]
+  id: _obor.1-platinum-belt1
+  name: Чёрная боевая разгрузка ДСРПУ
+  suffix: ДСРПУ
+  description: "Чёрная боевая разгрузка отряда Platinum Департамента Спасательно-Реанимационных Платных Услуг. Вытянутая вместительная разгрузка с удобными кармашками для оружия, магазинов и патронов. Всё необходимое для боя всегда под рукой. Oboronovich Inc. Все права защищены."
+  components:
+  - type: Sprite
+    sprite: _Oboronovich/Clothing/DSPRY/platinum-belt1.rsi
+  - type: Clothing
+    sprite: _Oboronovich/Clothing/DSPRY/platinum-belt1.rsi
+  - type: Storage
+    maxItemSize: Huge
+    grid:
+    - 0,0,3,3
+    whitelist:
+      components:
+      - Gun
+      - BallisticAmmoProvider
+      - CartridgeAmmo
+  - type: Item
+    size: Ginormous
+    shape:
+    - 0,0,8,2
+  - type: StaticPrice
+    price: 500
+
+# ---------- Костюмы ----------
+
+- type: entity
+  parent: [ClothingUniformSkirtBase, BaseCentcommContraband]
+  id: _obor.1-platinum-uniform1
+  name: Защитный костюм ДСРПУ
+  suffix: ДСРПУ
+  description: "Защитный костюм отряда Platinum Департамента Спасательно-Реанимационных Платных Услуг. Плотная форма штурмовых групп с бронированными вставками на сгибах. Слегка защищает от ударов, порезов и огня, а от пуль — чуть лучше. Рассчитан на ношение под бронёй. Oboronovich Inc. Все права защищены."
+  components:
+  - type: Sprite
+    sprite: _Oboronovich/Clothing/DSPRY/platinum-uniform1.rsi
+  - type: Clothing
+    sprite: _Oboronovich/Clothing/DSPRY/platinum-uniform1.rsi
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.95
+        Slash: 0.95
+        Piercing: 0.90
+        Heat: 0.95
+
+- type: entity
+  parent: [ClothingUniformSkirtBase, BaseCentcommContraband]
+  id: _obor.1-platinum-uniform2
+  name: Защитный костюм ДСРПУ
+  suffix: ДСРПУ
+  description: "Защитный костюм отряда Platinum Департамента Спасательно-Реанимационных Платных Услуг. Плотная форма штурмовых групп с бронированными вставками на сгибах. Слегка защищает от ударов, порезов и огня, а от пуль — чуть лучше. Рассчитан на ношение под бронёй. Oboronovich Inc. Все права защищены."
+  components:
+  - type: Sprite
+    sprite: _Oboronovich/Clothing/DSPRY/platinum-uniform2.rsi
+  - type: Clothing
+    sprite: _Oboronovich/Clothing/DSPRY/platinum-uniform2.rsi
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.95
+        Slash: 0.95
+        Piercing: 0.90
+        Heat: 0.95
+
+- type: entity
+  parent: [ClothingUniformSkirtBase, BaseCentcommContraband]
+  id: _obor.1-platinum-uniform3
+  name: Защитный костюм ДСРПУ
+  suffix: ДСРПУ
+  description: "Защитный костюм отряда Platinum Департамента Спасательно-Реанимационных Платных Услуг. Плотная форма штурмовых групп с бронированными вставками на сгибах. Слегка защищает от ударов, порезов и огня, а от пуль — чуть лучше. Рассчитан на ношение под бронёй. Oboronovich Inc. Все права защищены."
+  components:
+  - type: Sprite
+    sprite: _Oboronovich/Clothing/DSPRY/platinum-uniform3.rsi
+  - type: Clothing
+    sprite: _Oboronovich/Clothing/DSPRY/platinum-uniform3.rsi
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.95
+        Slash: 0.95
+        Piercing: 0.90
+        Heat: 0.95
+
+#======================================================================
+#  ПЛАКАТЫ
+#======================================================================
+
+- type: entity
+  abstract: true
+  parent: BaseSignWeak
+  id: DSRPYposterbase
+  components:
+  - type: Sprite
+    sprite: _Oboronovich/Clothing/DSPRY/posters-trauma.rsi
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 5
+      behaviors:
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          PosterBroken:
+            min: 1
+            max: 1
+        offset: 0
+  - type: Construction
+    graph: PosterGraph
+    node: start
+
+- type: entity
+  parent: DSRPYposterbase
+  id: civ-poster1
+  name: "Отдел MDRG корпорации Oboronovich Inc. — забота о людях и здоровье!"
+  suffix: ДСРПУ
+  description: "Главная цель корпорации — сохранить жизнь пользователя и того, кого он спасает."
+  components:
+  - type: Sprite
+    state: civ-poster1
+
+- type: entity
+  parent: DSRPYposterbase
+  id: civ-poster2
+  name: "Причастность MDRG к технологиям Cybersun"
+  suffix: ДСРПУ
+  description: "Oboronovich Inc. Все права защищены."
+  components:
+  - type: Sprite
+    state: civ-poster2
+
+- type: entity
+  parent: DSRPYposterbase
+  id: civ-poster3
+  name: "Причастность MDRG к поставкам продукции представителям Syndicate"
+  suffix: ДСРПУ
+  description: "Oboronovich Inc. Все права защищены."
+  components:
+  - type: Sprite
+    state: civ-poster3
